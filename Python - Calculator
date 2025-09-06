@@ -1,0 +1,22 @@
+operator = input("Select operator that you want to perform (+, -, *, /): ")
+
+if operator not in {"+", "-", "*", "/"}:
+    print("Invalid operator! Please choose from +, -, * /")
+else:
+    num1 = int(input("Input first number: "))
+    num2 = int(input("Input second number: "))
+
+if operator == "+":
+    result = num1 + num2
+elif operator == "-":
+    result = num1 - num2
+elif operator == "*":
+    result = num1 * num2
+elif operator == "/":
+    result = num1 / num2
+else:
+    validOperation = False
+
+if validOperation:
+    print(f"{num1} {operator} {num2} = {round(result, 3)}")
+    
